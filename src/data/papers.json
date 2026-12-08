@@ -1,10 +1,59 @@
 [
   {
+    "title": "Temporal Poisoning: Clean-Label Backdoors via Event Redistribution in SNNs",
+    "year": "2026",
+    "citation_count": 1,
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:cFHS6HbyZ2cC",
+    "authors": "Gorka Abad et al."
+  },
+  {
     "title": "Removing the Trigger, Not the Backdoor: Alternative Triggers and Latent Backdoors",
     "year": "2026",
-    "citation_count": 0,
+    "citation_count": 1,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:70eg2SAEIzsC",
     "authors": "Gorka Abad and Ermes Franch and Stefanos Koffas and Stjepan Picek"
+  },
+  {
+    "title": "Beyond Scalar Probes: Exploiting Vector-Valued Outputs in ReLU Networks For Signature Extraction",
+    "year": "2026",
+    "citation_count": 0,
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:f2IySw72cVMC",
+    "authors": "Gorka Abad et al."
+  },
+  {
+    "title": "When the World Lies: Backdoor Attacks on Latent World Models for Downstream Control",
+    "year": "2026",
+    "citation_count": 0,
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:a0OBvERweLwC",
+    "authors": "Gorka Abad et al."
+  },
+  {
+    "title": "MeMark: Membrane-Space Watermarking for Spiking Neural Networks",
+    "year": "2026",
+    "citation_count": 0,
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:yD5IFk8b50cC",
+    "authors": "Gorka Abad et al."
+  },
+  {
+    "title": "Sok: The last line of defense: On backdoor defense evaluation",
+    "year": "2025",
+    "citation_count": 10,
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:lSLTfruPkqcC",
+    "authors": "Gorka Abad and Marina Kr\u010dek and Stefanos Koffas and Behrad Tajalli and Marco Arazzi and Roberto Ria\u00f1o and Xiaoyun Xu and Zhuoran Liu and Antonino Nocera and Stjepan Picek"
+  },
+  {
+    "title": "Flashy backdoor: Real-world environment backdoor attack on snns with dvs cameras",
+    "year": "2025",
+    "citation_count": 9,
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:j3f4tGmQtD8C",
+    "authors": "Roberto Ria\u00f1o and Gorka Abad and Stjepan Picek and Aitor Urbieta"
+  },
+  {
+    "title": "Time-distributed backdoor attacks on federated spiking learning",
+    "year": "2025",
+    "citation_count": 8,
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:mVmsd5A6BfQC",
+    "authors": "Gorka Abad and Stjepan Picek and Aitor Urbieta"
   },
   {
     "title": "Membership privacy evaluation in deep spiking neural networks",
@@ -12,27 +61,6 @@
     "citation_count": 5,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:e5wmG9Sq2KIC",
     "authors": "Jiaxin Li and Gorka Abad and Stjepan Picek and Mauro Conti"
-  },
-  {
-    "title": "Flashy backdoor: Real-world environment backdoor attack on snns with dvs cameras",
-    "year": "2025",
-    "citation_count": 4,
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:j3f4tGmQtD8C",
-    "authors": "Roberto Ria\u00f1o and Gorka Abad and Stjepan Picek and Aitor Urbieta"
-  },
-  {
-    "title": "Sok: The last line of defense: On backdoor defense evaluation",
-    "year": "2025",
-    "citation_count": 4,
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:lSLTfruPkqcC",
-    "authors": "Gorka Abad and Marina Kr\u010dek and Stefanos Koffas and Behrad Tajalli and Marco Arazzi and Roberto Ria\u00f1o and Xiaoyun Xu and Zhuoran Liu and Antonino Nocera and Stjepan Picek"
-  },
-  {
-    "title": "Time-distributed backdoor attacks on federated spiking learning",
-    "year": "2025",
-    "citation_count": 3,
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:mVmsd5A6BfQC",
-    "authors": "Gorka Abad and Stjepan Picek and Aitor Urbieta"
   },
   {
     "title": "Backdoor attacks on transformers for tabular data: An empirical study",
@@ -51,7 +79,7 @@
   {
     "title": "Sneaky Spikes: Uncovering Stealthy Backdoor Attacks in Spiking Neural Networks with Neuromorphic Data",
     "year": "2024",
-    "citation_count": 38,
+    "citation_count": 41,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:dhFuZR0502QC",
     "authors": "Gorka Abad and Oguzhan Ersoy and Stjepan Picek and Aitor Urbieta"
   },
@@ -72,28 +100,28 @@
   {
     "title": "Rethinking the trigger-injecting position in graph backdoor attack",
     "year": "2023",
-    "citation_count": 17,
+    "citation_count": 18,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:W7OEmFMy1HYC",
     "authors": "Jing Xu and Gorka Abad and Stjepan Picek"
   },
   {
     "title": "Sniper Backdoor: Single Client Targeted Backdoor Attack in Federated Learning",
     "year": "2023",
-    "citation_count": 13,
+    "citation_count": 18,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:zYLM7Y9cAGgC",
     "authors": "Gorka Abad and Servio Paguada and Oguzhan Ersoy and Stjepan Picek and Victor Julio Ram\u00edrez-Dur\u00e1n and Aitor Urbieta"
   },
   {
     "title": "SoK: A Systematic Evaluation of Backdoor Trigger Characteristics in Image Classification",
     "year": "2023",
-    "citation_count": 12,
+    "citation_count": 13,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:Tyk-4Ss8FVUC",
     "authors": "Gorka Abad and Jing Xu and Stefanos Koffas and Behrad Tajalli and Stjepan Picek and Mauro Conti"
   },
   {
     "title": "Tabdoor: Backdoor vulnerabilities in transformer-based neural networks for tabular data",
     "year": "2023",
-    "citation_count": 4,
+    "citation_count": 6,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:MXK_kJrjxJIC",
     "authors": "Bart Pleiter and Behrad Tajalli and Stefanos Koffas and Gorka Abad and Jing Xu and Martha Larson and Stjepan Picek"
   },
@@ -114,14 +142,14 @@
   {
     "title": "Poster: Backdoor attacks on spiking nns and neuromorphic datasets",
     "year": "2022",
-    "citation_count": 17,
+    "citation_count": 18,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:IjCSPb-OGe4C",
     "authors": "Gorka Abad and Oguzhan Ersoy and Stjepan Picek and V\u00edctor Julio Ram\u00edrez-Dur\u00e1n and Aitor Urbieta"
   },
   {
     "title": "On the Security & Privacy in Federated Learning",
     "year": "2021",
-    "citation_count": 40,
+    "citation_count": 51,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KasGG7wAAAAJ&citation_for_view=KasGG7wAAAAJ:UeHWp8X0CEIC",
     "authors": "Gorka Abad and Stjepan Picek and Aitor Urbieta"
   }
