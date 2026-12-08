@@ -2,6 +2,9 @@ import json
 import os
 import time
 import sys
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
 from scholarly import scholarly, ProxyGenerator
 
 
@@ -14,6 +17,24 @@ def setup_proxy():
         scholarly.use_proxy(pg, pg)  # also route citations? pages via ScraperAPI, not FreeProxies
     else:
         print("Warning: proxy setup failed, trying direct connection")
+
+
+FALLBACK_AUTHORS = "Gorka Abad et al."
+
+
+def arxiv_authors(title):
+    """Author list from arXiv on an exact title match; None if not found."""
+    q = urllib.parse.quote(f'ti:"{title.replace(":", " ")}"')
+    try:
+        xml = urllib.request.urlopen(f"http://export.arxiv.org/api/query?max_results=5&search_query={q}", timeout=30).read()
+        entries = ET.fromstring(xml).findall("a:entry", ns := {"a": "http://www.w3.org/2005/Atom"})
+    except (OSError, ET.ParseError):
+        return None
+    norm = lambda t: " ".join(t.lower().split())
+    for entry in entries:
+        if norm(entry.findtext("a:title", "", ns)) == norm(title):
+            return " and ".join(n.text for n in entry.findall("a:author/a:name", ns))
+    return None
 
 
 def fetch_papers(author_id, known_authors):
@@ -34,7 +55,7 @@ def fetch_papers(author_id, known_authors):
         title = bib.get("title", "Unknown")
         year = bib.get("pub_year", "Unknown")
         citation_count = pub.get("num_citations", 0)
-        authors = known_authors.get(title, "Gorka Abad et al.")
+        authors = known_authors.get(title, FALLBACK_AUTHORS)
 
         try:
             # Fill the publication to get complete details including authors
@@ -45,6 +66,9 @@ def fetch_papers(author_id, known_authors):
             time.sleep(1)  # Be polite to Google Scholar
         except Exception as e:
             print(f"Could not fill details for paper: {e}")
+
+        if authors == FALLBACK_AUTHORS:
+            authors = arxiv_authors(title) or authors
 
         # Create a simplified object
         paper = {
