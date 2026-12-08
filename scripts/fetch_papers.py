@@ -11,7 +11,7 @@ def setup_proxy():
     pg = ProxyGenerator()
     ok = pg.ScraperAPI(key) if key else pg.FreeProxies()
     if ok:
-        scholarly.use_proxy(pg)
+        scholarly.use_proxy(pg, pg)  # also route citations? pages via ScraperAPI, not FreeProxies
     else:
         print("Warning: proxy setup failed, trying direct connection")
 
